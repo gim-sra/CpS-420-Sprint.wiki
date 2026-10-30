@@ -57,11 +57,10 @@ This sprint helped me connect what we learned in CpS 420 about testing, teamwork
 
 By testing containers locally, I learned why it is important to verify that an application works before deploying it to a server. I also applied knowledge from my Linux and networking classes while working with the command line, testing Nginx on localhost, and investigating server configuration and environment variables.
 
-Working with Rachel reminded me that communication and sharing progress are important parts of software engineering.
 
 ### Connect — Rachel Eniola
 
-*Rachel: Add a personal reflection about the work you completed and how it connects to CpS 420 or other BJU courses.*
+*Rachel: 
 
 ### Inspect — Team
 
@@ -85,30 +84,3 @@ This should make it easier to identify problems early and help both team members
 
 ## 5. Team Analysis
 
-### Throughput
-
-Our team completed all three planned user stories during Sprint 3.
-
-- Review existing Django and container configuration: 2 points
-- Build the Django image using Podman: 3 points
-- Get the container running locally: 3 points
-
-**Total Throughput: 8 story points**
-
-### Stability
-
-The number of bugs introduced after each push has not yet been confirmed.
-
-**Running Bug Total: [Enter actual number]**
-
-### Velocity Projection
-
-Based on our Sprint 3 performance, we estimate that our team can complete approximately 8 story points during the next sprint.
-
-Our main focus will be deploying the application to the remote server and implementing security and automation features.
-
-**Projected Velocity: 8 story points**
-
-### Corrections
-
-[Add the professor's feedback from the previous sprint and explain what changes the team made.]
