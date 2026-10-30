@@ -29,7 +29,18 @@ Rachel & Ezra | Give access to Dr. Sarah Gathered
 * Get the container running locally    
 
 3. Log of time spent per person per sprint.
-
+|_. Date |_. Hours |_. Description of Work |
+| Oct. 10 | 1 hr 30 min | Worked on setting up Podman and creating a test container to understand how containerization works. |
+| Oct. 13 | 1 hr 15 min | Tested the Nginx container locally and checked whether the web server was accessible through localhost. |
+| Oct. 15 | 1 hr 15 min | Attended the CpS 420 work session. Worked on the Podman container setup and discussed the deployment process with Rachel. |
+| Oct. 17 | 1 hr 30 min | Downloaded and explored the Arts & Culture Django repository on my local computer. Reviewed the project structure and important files. |
+| Oct. 20 | 1 hr 15 min | Reviewed the Django backend, Dockerfile, and Compose configuration to understand how the application is containerized. |
+| Oct. 22 | 1 hr 15 min | Attended the CpS 420 work session. Built the Django application image using Podman and verified that the image was created successfully. |
+| Oct. 24 | 1 hr 45 min | Reviewed the Django startup scripts, PostgreSQL configuration, and Nginx settings to understand how the containers work together. |
+| Oct. 26 | 1 hr 15 min | Investigated environment variables, Podman secrets, and configuration requirements for running the application. |
+| Oct. 28 | 1 hr 30 min | Inspected the existing Podman container and reviewed the steps needed to deploy the application to a remote server. |
+| Oct. 29 | 1 hr 15 min | Attended the CpS 420 work session. Discussed the remaining DevOps sprint tasks, including server deployment, GitHub Actions, security, monitoring, and automatic updates. |
+| Oct. 30 | 1 hr 15 min | Reviewed the sprint assignments and organized the next steps for deploying the container to the professor-provided server. |
 
 
 4. Reflections ("Connect" should be per person; "Inspect" and "Adapt" may be per team.)
