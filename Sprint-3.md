@@ -49,14 +49,66 @@
 | Oct. 30 | 1 hr 15 min | Reviewed the sprint assignments and organized the next steps for deploying the container to the professor-provided server. |
 
 
-4. Reflections ("Connect" should be per person; "Inspect" and "Adapt" may be per team.)
-Connect your work to course content from this class or other classes at BJU. For instance, what did you do in this sprint that connected to Software Engineering principles from class or the textbook? How have you applied skills, techniques, tools, or knowledge from other courses to this project?
+## 4. Reflections
 
-Inspect: How effectively did you contribute to the project this sprint? How can you better apply course principles? What surprised you about the process that you can learn from?
-Adapt: How can you improve your effectiveness and contributions next sprint? How can you help your teammates be more effective?
+### Connect — Ezra Kim
 
-5. Analysis for team
-Throughput: Note the number of points completed for this sprint.
-Stability: track the number of bugs introduced after each push as a single, running total for the sprint.
-Velocity projection: estimate the number of points you will complete in the next sprint.
-Corrections (where applicable): summarize action items from Professor's feedback from the last sprint and describe your changes.
+This sprint helped me connect what we learned in CpS 420 about testing, teamwork, and developing software in manageable steps. Before building the Django image with Podman, I reviewed the project's Dockerfile, Compose configuration, and Django backend to understand how the different parts work together.
+
+By testing containers locally, I learned why it is important to verify that an application works before deploying it to a server. I also applied knowledge from my Linux and networking classes while working with the command line, testing Nginx on localhost, and investigating server configuration and environment variables.
+
+Working with Rachel reminded me that communication and sharing progress are important parts of software engineering.
+
+### Connect — Rachel Eniola
+
+*Rachel: Add a personal reflection about the work you completed and how it connects to CpS 420 or other BJU courses.*
+
+### Inspect — Team
+
+Our team completed all three planned user stories for a total of eight story points. We reviewed the existing configuration, built the Django image with Podman, and got the container running locally.
+
+This gave us a stronger understanding of the application before deploying it to the professor-provided server.
+
+One challenge was that understanding the Django, PostgreSQL, Nginx, and container configurations took more time than expected.
+
+We can improve by documenting our troubleshooting steps and testing each change before moving on to the next task.
+
+### Adapt — Team
+
+Next sprint, we plan to divide the remaining deployment tasks into smaller steps with clear responsibilities.
+
+Our priorities are getting the container running on the remote server, securing server access, and then setting up GitHub Actions, downtime notifications, and automatic updates.
+
+We will communicate progress more regularly, review each other's work, and keep a running record of bugs found after pushes.
+
+This should make it easier to identify problems early and help both team members contribute effectively.
+
+## 5. Team Analysis
+
+### Throughput
+
+Our team completed all three planned user stories during Sprint 3.
+
+- Review existing Django and container configuration: 2 points
+- Build the Django image using Podman: 3 points
+- Get the container running locally: 3 points
+
+**Total Throughput: 8 story points**
+
+### Stability
+
+The number of bugs introduced after each push has not yet been confirmed.
+
+**Running Bug Total: [Enter actual number]**
+
+### Velocity Projection
+
+Based on our Sprint 3 performance, we estimate that our team can complete approximately 8 story points during the next sprint.
+
+Our main focus will be deploying the application to the remote server and implementing security and automation features.
+
+**Projected Velocity: 8 story points**
+
+### Corrections
+
+[Add the professor's feedback from the previous sprint and explain what changes the team made.]
