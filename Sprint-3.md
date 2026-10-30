@@ -1,35 +1,41 @@
-Sprint 3 Report
-Group: Rachel Eniola, Ezra Kim
-Due Date: Oct 29th, 2026
+# Sprint 3 Report
 
+**Group:** Rachel Eniola, Ezra Kim  
+**Due Date:** October 29, 2026
 
-1. A list of goals/tasks for team.
+## 1. Goals and Tasks for the Team
 
-**Story Points:**
-               User Story                          |Story Points | Status
------------------------------------------------------------------------------
-Review existing Django and container configuration |      2      | Completed
-Build the Django image using Podman                |      3      | Completed
-Get the container running locally                  |      3      | Completed
+### Story Points
 
+| User Story | Story Points | Status |
+| --- | ---: | --- |
+| Review existing Django and container configuration | 2 | Completed |
+| Build the Django image using Podman | 3 | Completed |
+| Get the container running locally | 3 | Completed |
 
-**Assignments:**
-Team Member   |                 Assignment                 |
-------------------------------------------------------------
-Rachel & Ezra | Upload and run the container on the server 
-Rachel & Ezra | Block remote root access           
-Rachel & Ezra | Configure GitHub Actions
-Rachel & Ezra | Set up notifications if the server goes down
-Rachel & Ezra | Configure automatic overnight updates
-Rachel & Ezra | Give access to Dr. Sarah Gathered
+### Assignments
 
-2. The work accomplished for team.
-* Review existing Django and container configuration
-* Build the Django image using Podman                
-* Get the container running locally    
+| Team Member | Assignment |
+| --- | --- |
+| Rachel & Ezra | Upload and run the container on the server |
+| Rachel & Ezra | Block remote root access |
+| Rachel & Ezra | Configure GitHub Actions |
+| Rachel & Ezra | Set up notifications if the server goes down |
+| Rachel & Ezra | Configure automatic overnight updates |
+| Rachel & Ezra | Give access to Dr. Sarah Gathered |
 
-3. Log of time spent per person per sprint.
-|_. Date |_. Hours |_. Description of Work |
+## 2. Work Accomplished by the Team
+
+- Reviewed existing Django and container configuration.
+- Built the Django image using Podman.
+- Got the container running locally.
+
+## 3. Log of Time Spent per Person per Sprint
+
+### Ezra Kim
+
+| Date | Hours | Description of Work |
+| --- | --- | --- |
 | Oct. 10 | 1 hr 30 min | Worked on setting up Podman and creating a test container to understand how containerization works. |
 | Oct. 13 | 1 hr 15 min | Tested the Nginx container locally and checked whether the web server was accessible through localhost. |
 | Oct. 15 | 1 hr 15 min | Attended the CpS 420 work session. Worked on the Podman container setup and discussed the deployment process with Rachel. |
