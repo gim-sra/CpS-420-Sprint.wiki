@@ -102,7 +102,7 @@ We will communicate progress more regularly, review each other's work, and keep 
 
 This should make it easier to identify problems early and help both team members contribute effectively.
 
-### 5. Team Analysis
+## 5. Team Analysis
 
 ### Throughput:
 
