@@ -104,18 +104,18 @@ This should make it easier to identify problems early and help both team members
 
 ### 5. Team Analysis
 
-##Throughput:
+## Throughput:
 
 Our team completed 8 story points this sprint. That covers all three planned user stories: reviewing the existing Django and container configuration (2 points), building the Django image with Podman (3 points), and getting the container running locally (3 points). Ezra handled most of the hands-on building on his laptop, while Rachel supported the work by researching the documentation, checking the Dockerfile, and helping troubleshoot errors. Most if not all work on the container was done in person, so that neither of us are confused on the others progress.
 
-###Stability: 
+### Stability: 
 
 We introduced 0 bugs after pushes this sprint, for a running total of 0. All of our work was done and tested locally on Ezra’s laptop, so nothing was pushed to a shared environment that could break. Next sprint, once we deploy to the server and set up GitHub Actions, we will begin tracking bugs after every push in a running log.
 
-###Velocity projection:
+### Velocity projection:
 
 We estimate that we will complete about 10 story points next sprint. The remaining work is uploading and running the container on the server, blocking remote root access, configuring GitHub Actions, setting up downtime notifications, configuring automatic overnight updates, and giving Dr. Gathered access. These tasks are new to us and may take longer than expected, so we are keeping our estimate close to what we finished this sprint.
 
-###Corrections:
+### Corrections:
 
 Dr. Gothard did not leave any feedback on the previous sprint, so there were no action items to correct this time. Instead, we looked back at our own work and made a few improvements on our own. We broke the remaining deployment work into smaller tasks with clear responsibilities, and we are keeping a record of our troubleshooting steps. If we receive feedback on this sprint, we will list the action items and describe our changes in the next one.
