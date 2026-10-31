@@ -66,7 +66,7 @@
 | Oct. 27 | 1 hr | Researched what is needed to deploy a container to a remote server, including SSH access, open ports, and firewall settings. |
 | Oct. 28 | 40 min | Researched GitHub Actions, security practices, monitoring, and automatic updates for the DevOps sprint, and organized my notes for Ezra. |
 | Oct. 29 | 1 hr 15 min | Attended the CpS 420 work session. Ezra and I went over the remaining tasks before upcoming sprint and decided how to split the server deployment, GitHub Actions, and monitoring work. Met with Dr. Gothard as to where we are in the project. |
-| Oct. 30 | 1 hr | Met with Ezra to review the running container on his laptop. I checked it our research and helped list the next steps (fourth sprint) for deploying to the professor-provided server. Watched Gabe Smith's Github Technology Presentation |
+| Oct. 30 | 30 min | Met with Ezra to review the running container on his laptop. I checked it our research and helped list the next steps (fourth sprint) for deploying to the professor-provided server. Watched Gabe Smith's Github Technology Presentation |
 | Oct. 31 | 2hr | Wrote up and submitted Third Sprint Assignment |
 
 ## 4. Reflections
