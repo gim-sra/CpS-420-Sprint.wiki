@@ -104,7 +104,7 @@ This should make it easier to identify problems early and help both team members
 
 ### 5. Team Analysis
 
-## Throughput:
+### Throughput:
 
 Our team completed 8 story points this sprint. That covers all three planned user stories: reviewing the existing Django and container configuration (2 points), building the Django image with Podman (3 points), and getting the container running locally (3 points). Ezra handled most of the hands-on building on his laptop, while Rachel supported the work by researching the documentation, checking the Dockerfile, and helping troubleshoot errors. Most if not all work on the container was done in person, so that neither of us are confused on the others progress.
 
