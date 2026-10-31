@@ -22,7 +22,7 @@
 | Rachel & Ezra | Configure GitHub Actions |
 | Rachel & Ezra | Set up notifications if the server goes down |
 | Rachel & Ezra | Configure automatic overnight updates |
-| Rachel & Ezra | Give access to Dr. Sarah Gathered |
+| Rachel & Ezra | Give access to Dr. Sarah Gothard |
 
 ## 2. Work Accomplished by the Team
 
