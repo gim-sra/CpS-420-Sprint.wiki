@@ -62,6 +62,8 @@
 | Nov. 12 | 2 hrs 30 min | Missed class work-day met up with Ezra and reviewed the existing GitHub Actions workflow in the project repository. Studied how the workflow works and investigated how it could be used for automatic deployment to the Linux server. |
 | Nov. 13 | 1 hr. 10 min | Continued planning the automatic deployment process using GitHub Actions. Reviewed the connection between the repository, container images, and Linux server, and discussed the remaining tasks with Ezra. |
 | Nov. 14 | 3 hr. 10 min | Wrote the fourth sprint determined how to better meet goal with the time we have left before the final sprint. Did the spiritual discussion/reflections assignment |
+| **Total** | **19 hr. 35min** | |
+
 
 
 
