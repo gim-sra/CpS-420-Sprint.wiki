@@ -73,51 +73,49 @@
 
 ## 4. Reflections
 
+## 4. Reflections
+
 ### Connect — Ezra Kim
 
-This sprint helped me connect what we learned in CpS 420 about testing, teamwork, and developing software in manageable steps. Before building the Django image with Podman, I reviewed the project's Dockerfile, Compose configuration, and Django backend to understand how the different parts work together.
+This sprint helped me connect what we learned in CpS 420 about DevOps, automation, and teamwork to a real project. I was able to apply knowledge from my Linux and networking classes by connecting to the Linux server using SSH and installing Podman. This helped me better understand how to manage a server remotely and prepare it for running containers.
 
-By testing containers locally, I learned why it is important to verify that an application works before deploying it to a server. I also applied knowledge from my Linux and networking classes while working with the command line, testing Nginx on localhost, and investigating server configuration and environment variables.
-
+I also learned more about how automatic updates and GitHub Actions can make managing and deploying an application easier. Setting up scheduled overnight updates showed me how automation can reduce manual work and help keep the server updated. By reviewing the Django and Infrastructure repositories and studying the existing GitHub Actions workflow, I gained a better understanding of how code changes can eventually be deployed automatically.
 
 ### Connect — Rachel Eniola
 
-During this sprint I learned a lot about how containers work, especially with Podman. I started out researching what containerization even is and how Podman compares to Docker, and then I learned how Nginx, Django, and PostgreSQL all connect inside our project. Ezra did most of the hands-on building on his laptop, but I helped by reading the documentation, checking the Dockerfile, and working through error messages with him. I also learned about environment variables, Podman secrets, and what it takes to deploy a container to a remote server, plus how GitHub Actions, security, monitoring, and automatic updates fit into DevOps. Outside of the container, I finished my requirements project and my discussion post before the October 24th deadline, and that taught me how to balance several assignments at once. Overall, I feel a lot more confident about how an application gets packaged and deployed, and I know what our next steps are for getting it onto the provided server.
+
 
 ### Inspect — Team
 
-Our team completed all three planned user stories for a total of eight story points. We reviewed the existing configuration, built the Django image with Podman, and got the container running locally.
+Our team worked on four main tasks for this sprint. We successfully connected to the existing Linux server using SSH, installed Podman, reviewed the Django and Infrastructure repositories, and configured scheduled overnight automatic updates. We also reviewed the existing GitHub Actions workflow and planned how to automate the deployment process.
 
-This gave us a stronger understanding of the application before deploying it to the professor-provided server.
+One challenge was learning how to use Podman on the Linux server and understanding how the different parts of the application and infrastructure work together. Configuring automatic updates also required us to research the correct commands and settings.
 
-One challenge was that understanding the Django, PostgreSQL, Nginx, and container configurations took more time than expected.
-
-We can improve by documenting our troubleshooting steps and testing each change before moving on to the next task.
+Although we made progress, the automatic deployment process using GitHub Actions is not fully implemented yet. We can improve by spending more time testing our configurations, documenting the steps we take, and communicating regularly about our progress.
 
 ### Adapt — Team
 
-Next sprint, we plan to divide the remaining deployment tasks into smaller steps with clear responsibilities.
+Next sprint, we plan to focus on completing the automatic deployment process using GitHub Actions. Our main priority is to connect the GitHub Actions workflow to the Linux server so that changes made to the repository can be deployed with less manual work.
 
-Our priorities are getting the container running on the remote server, securing server access, and then setting up GitHub Actions, downtime notifications, and automatic updates.
+We also plan to continue working with Podman containers and images to make sure the application can run properly on the server. Other remaining tasks include improving server security, setting up downtime notifications, and testing the automatic update configuration.
 
-We will communicate progress more regularly, review each other's work, and keep a running record of bugs found after pushes.
+We will continue dividing tasks between team members, documenting our work, and testing each configuration before moving on to the next step. This should help us catch problems earlier, improve our understanding of the deployment process, and work more efficiently as a team.
 
-This should make it easier to identify problems early and help both team members contribute effectively.
+
 
 ## 5. Team Analysis
 
 ### Throughput:
 
-Our team completed 8 story points this sprint. That covers all three planned user stories: reviewing the existing Django and container configuration (2 points), building the Django image with Podman (3 points), and getting the container running locally (3 points). Ezra handled most of the hands-on building on his laptop, while Rachel supported the work by researching the documentation, checking the Dockerfile, and helping troubleshoot errors. Most if not all work on the container was done in person, so that neither of us are confused on the others progress.
+
 
 ### Stability: 
 
-We introduced 0 bugs after pushes this sprint, for a running total of 0. All of our work was done and tested locally on Ezra’s laptop, so nothing was pushed to a shared environment that could break. Next sprint, once we deploy to the server and set up GitHub Actions, we will begin tracking bugs after every push in a running log.
+
 
 ### Velocity projection:
 
-We estimate that we will complete about 10 story points next sprint. The remaining work is uploading and running the container on the server, blocking remote root access, configuring GitHub Actions, setting up downtime notifications, configuring automatic overnight updates, and giving Dr. Gathered access. These tasks are new to us and may take longer than expected, so we are keeping our estimate close to what we finished this sprint.
+
 
 ### Corrections:
 
-Dr. Gothard did not leave any feedback on the previous sprint, so there were no action items to correct this time. Instead, we looked back at our own work and made a few improvements on our own. We broke the remaining deployment work into smaller tasks with clear responsibilities, and we are keeping a record of our troubleshooting steps. If we receive feedback on this sprint, we will list the action items and describe our changes in the next one.
