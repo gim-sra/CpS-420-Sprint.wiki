@@ -52,26 +52,8 @@
 
 ### Rachel Eniola
 
-| Date | Hours | Description of Work |
-| --- | --- | --- |
-| Oct. 12 | 45 min | Read the Podman documentation on images, containers, and running rootless containers. Took notes to share with Ezra. (used AI for research purposes) |
-|Oct.  13 | 1 hr 15 min | Class Lecture. |
-| Oct. 14 | 1 hr 12 min | Started the requirements project for an app. Defined the app idea, identified the users. (Didn't now it was group project at this point) |
-| Oct. 15 | 1 hr 15 min | Attended the CpS 420 work session with Ezra. I looked up documentation and troubleshooting steps while Ezra ran the Podman commands on his laptop, and we talked through how deployment would work. |
-| Oct. 16 | 1 hr | Researched how Nginx works as a web server and reverse proxy, and how it connects to Django and PostgreSQL in our project. |
-| Oct. 21 | 1 hr 30 min | Continued the requirements project after fall break. Listened to Mr. Alberts interview again. Wrote the functional and non-functional requirements and put together the main use cases. |
-| Oct. 22 | 1 hr 15 min | Attended the CpS 420 work session. Ezra built the Django image on his laptop while I checked the Dockerfile against the documentation, helped read error messages. |
-| Oct. 23 | 1 hr | Researched and drafted my discussion post on the Fall and how it has impacted my major. |
-| Oct. 24 | 30 min | Revised/proofread/responded to the discussion post(s), finished the requirements project, and submitted both before the deadline. |
-| Oct. 26 | 1 hr 15 min | Researched environment variables, Podman secrets, and the configuration the application needs to run, then shared my findings with Ezra. |
-| Oct. 27 | 1 hr 15 min | Class Lecture. |
-| Oct. 27 | 1 hr | Researched what is needed to deploy a container to a remote server, including SSH access, open ports, and firewall settings. |
-| Oct. 28 | 40 min | Researched GitHub Actions, security practices, monitoring, and automatic updates for the DevOps sprint, and organized my notes for Ezra. |
-| Oct. 29 | 1 hr 15 min | Attended the CpS 420 work session. Ezra and I went over the remaining tasks before upcoming sprint and decided how to split the server deployment, GitHub Actions, and monitoring work. Met with Dr. Gothard as to where we are in the project. |
-| Oct. 30 | 30 min | Met with Ezra to review the running container on his laptop. I checked it our research and helped list the next steps (fourth sprint) for deploying to the professor-provided server. Watched Gabe Smith's Github Technology Presentation |
-| Oct. 31 | 2hr | Wrote up and submitted Third Sprint Assignment |
 
-## 4. Reflections
+
 
 ## 4. Reflections
 
