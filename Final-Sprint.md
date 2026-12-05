@@ -20,28 +20,55 @@
 | Implement and test automatic deployment | 3 | Not Completed |
 | **Total** | **15** | **8 Points Completed** |
 
+## 1. Goals and Tasks for the Team
+
+### Story Points
+
+| User Story | Story Points | Status |
+| --- | ---: | --- |
+| Configure Linux server and SSH security | 2 | Completed |
+| Connect GitHub Actions to the Linux server | 2 | Completed |
+| Verify container environment | 1 | Completed |
+| Configure GitHub repository and deployment environment | 2 | Completed |
+| Review and analyze existing deployment process | 1 | Completed |
+| Configure server Secrets and SSL certificates | 2 | Completed |
+| Configure automatic testing and image building | 2 | Completed |
+| Implement and test automatic deployment | 3 | Completed |
+| **Total** | **15** | **15 Points Completed** |
+
 ### Assignments
 
 | Team Member | Assignment |
 | --- | --- |
-| Rachel & Ezra | Configure the Linux server, deployment account, and SSH security. |
-| Rachel & Ezra | Connect GitHub Actions to the Linux server using GitHub Secrets. |
+| Rachel & Ezra | Configure the Ubuntu server, deployment account, and SSH security. |
+| Rachel & Ezra | Configure GitHub Secrets and connect GitHub Actions to the Linux server. |
 | Rachel & Ezra | Verify Docker, Podman, and Podman Compose functionality. |
-| Rachel & Ezra | Configure GitHub authentication and prepare the project repositories on the server. |
-| Rachel & Ezra | Configure the deployment environment and review the existing deployment process. |
-| Rachel & Ezra | Work on implementing and testing the CI/CD pipeline. |
+| Rachel & Ezra | Configure GitHub authentication and prepare the project repositories. |
+| Rachel & Ezra | Configure server environment variables, Secrets, and internal SSL certificates. |
+| Rachel & Ezra | Review and improve the existing deployment process. |
+| Rachel & Ezra | Configure automated testing and Docker image building through GitHub Actions. |
+| Rachel & Ezra | Implement automated image transfer and container deployment using Podman. |
+| Rachel & Ezra | Test and verify the CI/CD pipeline and web server availability. |
 
 ## 2. Work Accomplished by the Team
 
-- Successfully connected to the Ubuntu Linux server and configured the dedicated `deployer` account with the necessary permissions.
-- Generated SSH keys and configured key-based authentication to access the Linux server without entering a password.
-- Configured GitHub Secrets and successfully tested SSH connections from GitHub Actions to the Linux server.
-- Verified the installation of Docker, Podman, and Podman Compose and successfully ran test containers.
+- Successfully configured the Ubuntu Linux server and the dedicated `deployer` account with the necessary permissions.
+- Generated SSH keys and configured secure, passwordless SSH access to the Linux server.
+- Configured GitHub Secrets and successfully established an SSH connection between GitHub Actions and the Linux server.
+- Verified the installation and functionality of Docker, Podman, and Podman Compose.
 - Installed GitHub CLI and configured GitHub authentication on the Linux server.
-- Downloaded the Arts & Culture Django project and its Infrastructure submodule onto the Linux server.
-- Created the deployment directory and configured the server-specific `.env.override` file.
-- Reviewed the existing deployment workflow and identified that the current deployment process builds container images directly on the Linux server.
-- Identified the need to separate the image-building process from the deployment process to improve the reliability and efficiency of the CI/CD pipeline.
+- Cloned the Arts & Culture Python repository and its Infrastructure submodule onto the server.
+- Created the deployment directory and configured server-specific environment variables using the `.env.override` file.
+- Configured the required server Secrets and internal SSL certificates.
+- Reviewed the existing Dockerfile, Compose configuration, and GitHub Actions deployment workflows.
+- Identified and addressed the problem of building container images directly on the deployment server.
+- Verified that automated Ruff code quality checks and Django tests were working successfully.
+- Implemented automated Docker image building through GitHub Actions.
+- Automated the transfer of built container images from GitHub Actions to the Ubuntu Linux server.
+- Implemented automated container deployment using Podman.
+- Successfully launched the Arts & Culture Django web server.
+- Verified web server availability by receiving an HTTP `200 OK` response.
+- Successfully implemented the CI/CD pipeline for automated testing, image building, image transfer, and container deployment.
 
 ## 3. Log of Time Spent per Person per Sprint
 
