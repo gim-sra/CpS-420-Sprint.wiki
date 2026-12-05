@@ -2,7 +2,7 @@
 # Sprint 5 Report
 
 **Group:** Rachel Eniola, Ezra Kim  
-**Due Date:** [Due Date]
+**Due Date:** December 5th, 2026
 
 ## 1. Goals and Tasks for the Team
 
@@ -58,7 +58,6 @@
 | Nov. 24 | 2 hrs | Installed GitHub CLI and configured GitHub authentication on the Linux server. Downloaded the Arts & Culture project and Infrastructure submodule. |
 | Dec. 1 | 2 hrs 30 min | Created the deployment directory and configured the server-specific `.env.override` file. Reviewed the environment variables required for deployment. |
 | Dec. 3 | 2 hrs | Reviewed the existing deployment workflow and identified the problem with building container images directly on the Linux server. Investigated how GitHub Actions could handle the image-building process instead. |
-
 | **Total (Estimated)** | **16 hrs** | |
 
 ### Rachel Eniola
@@ -109,23 +108,6 @@ We will continue documenting our work and testing each configuration before movi
 
 
 
-## 3. Log of Time Spent per Person per Sprint
 
-### Ezra Kim
 
-| Date | Hours | Description of Work |
-| --- | --- | --- |
-| Nov. 16 | 1 hr 15 min | Reviewed the remaining DevOps tasks from Sprint 4 and planned the next steps for completing the automatic deployment process. |
-| Nov. 17 | 2 hrs | Connected to the Ubuntu Linux server and configured the dedicated deployer account and necessary user permissions. |
-| Nov. 19 | 2 hrs 30 min | Generated SSH keys and configured key-based authentication to securely access the Linux server without entering a password. |
-| Nov. 20 | 2 hrs | Configured GitHub Secrets and successfully tested the SSH connection from GitHub Actions to the Linux server. |
-| Nov. 23 | 2 hrs | Verified the installation of Docker, Podman, and Podman Compose. Ran test containers to make sure the container environment was working properly. |
-| Nov. 24 | 2 hrs | Installed GitHub CLI and configured GitHub authentication on the Linux server. Downloaded the Arts & Culture project and Infrastructure submodule. |
-| Dec. 1 | 2 hrs 30 min | Created the deployment directory and configured the server-specific `.env.override` file. Reviewed the environment variables required for deployment. |
-| Dec. 3 | 2 hrs 15 min | Reviewed the existing deployment workflow and identified the problem with building container images directly on the Linux server. Investigated how GitHub Actions could handle the image-building process instead. |
-| Dec. 4 | 1 hr 30 min | Reviewed the current progress and identified the remaining tasks, including server Secrets, SSL certificates, automatic image building, and CI/CD pipeline testing. |
-| Dec. 5 | 1 hr | Planned: Complete the Sprint 5 report and document the completed and remaining DevOps tasks. |
-| **Total (Estimated)** | **19 hrs** | |
-
-### Rachel Eniola
 
