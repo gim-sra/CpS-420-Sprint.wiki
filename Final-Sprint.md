@@ -75,17 +75,23 @@
 
 ### Ezra Kim
 
+### Ezra Kim
+
 | Date | Hours | Description of Work |
 | --- | --- | --- |
-| Nov. 16 | 1 hr | Reviewed the remaining DevOps tasks from Sprint 4 and planned the next steps for completing the automatic deployment process. |
-| Nov. 17 | 2 hrs | Connected to the Ubuntu Linux server and configured the dedicated deployer account and necessary user permissions. |
-| Nov. 19 | 2 hrs 30 min | Generated SSH keys and configured key-based authentication to securely access the Linux server without entering a password. |
-| Nov. 20 | 2 hrs | Configured GitHub Secrets and successfully tested the SSH connection from GitHub Actions to the Linux server. |
-| Nov. 23 | 2 hrs | Verified the installation of Docker, Podman, and Podman Compose. Ran test containers to make sure the container environment was working properly. |
-| Nov. 24 | 2 hrs | Installed GitHub CLI and configured GitHub authentication on the Linux server. Downloaded the Arts & Culture project and Infrastructure submodule. |
-| Dec. 1 | 2 hrs 30 min | Created the deployment directory and configured the server-specific `.env.override` file. Reviewed the environment variables required for deployment. |
-| Dec. 3 | 2 hrs | Reviewed the existing deployment workflow and identified the problem with building container images directly on the Linux server. Investigated how GitHub Actions could handle the image-building process instead. |
+| Nov. 16 | 1 hr | Reviewed the remaining DevOps tasks from Sprint 4 and planned the automatic deployment process. |
+| Nov. 17 | 1 hr 30 min | Configured the Ubuntu Linux server, deployment account, and necessary user permissions. |
+| Nov. 19 | 1 hr 30 min | Set up secure SSH access, configured GitHub Secrets, and successfully tested the connection between GitHub Actions and the Linux server. |
+| Nov. 23 | 1 hr 30 min | Verified Docker, Podman, and Podman Compose functionality by running test containers. |
+| Nov. 24 | 1 hr | Configured GitHub authentication using GitHub CLI and cloned the Python repository and Infrastructure submodule. |
+| Nov. 30 | 2 hrs | Configured server environment variables, required Secrets, and internal SSL certificates. |
+| Dec. 1 | 1 hr 30 min | Reviewed existing Docker and deployment configurations and identified improvements to the deployment process. |
+| Dec. 2 | 1 hr 30 min | Verified automated Ruff checks and Django tests and implemented automated Docker image building through GitHub Actions. |
+| Dec. 3 | 2 hrs | Automated image transfer to the Ubuntu server and implemented automated container deployment using Podman. |
+| Dec. 4 | 1 hr 30 min | Tested the CI/CD pipeline, successfully launched the Django web server, and verified server availability with an HTTP `200 OK` response. |
+| Dec. 5 | 1 hr | Planned: Complete the Sprint 5 report and document the final deployment process. |
 | **Total (Estimated)** | **16 hrs** | |
+
 
 ### Rachel Eniola
 
