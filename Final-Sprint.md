@@ -72,9 +72,6 @@
 
 ## 3. Log of Time Spent per Person per Sprint
 
-
-### Ezra Kim
-
 ### Ezra Kim
 
 | Date | Hours | Description of Work |
@@ -92,6 +89,7 @@
 | Dec. 5 | 1 hr | Planned: Complete the Sprint 5 report and document the final deployment process. |
 | **Total (Estimated)** | **16 hrs** | |
 
+Total hours of the entire project: 76 hours
 
 ### Rachel Eniola
 
