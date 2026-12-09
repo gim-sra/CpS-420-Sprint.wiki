@@ -164,8 +164,7 @@ We will continue documenting our work and testing each configuration before movi
 Our team completed 15 story points this sprint, covering all eight planned user stories. We secured the Linux server and SSH access (2 points), connected GitHub Actions to the server (2), verified the container environment (1), configured the repository and deployment environment (2), reviewed the existing deployment process (1), configured secrets and SSL certificates (2), set up automatic testing and image building (2), and implemented and tested automatic deployment (3).
 
 ### Stability:
-We introduced 0 bugs after pushes this sprint, for a running total of 0. We received some pipeline (we are still working with pipeline) errors which we would just look up or research.
-
+We introduced 0 bugs after pushes this sprint, for a running total of 0. We received some pipeline errors which we would just look up or research. (we are still working with pipeline with configurations/setups) 
 ### Velocity projection:
 This is our final sprint, so we have no next sprint to estimate. For a future team, we suggest starting deployment early even if with not much substantial research, downtime notifications, checking server security and automatic updates, and documenting the deployment process.
 
