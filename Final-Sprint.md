@@ -6,23 +6,7 @@
 
 ## 1. Goals and Tasks for the Team
 
-### Story Points
-
-| User Story | Story Points | Status |
-| --- | ---: | --- |
-| Configure Linux server and SSH security | 2 | Completed |
-| Connect GitHub Actions to the Linux server | 2 | Completed |
-| Verify container environment | 1 | Completed |
-| Configure GitHub repository and deployment environment | 2 | Completed |
-| Review and analyze existing deployment process | 1 | Completed |
-| Configure server Secrets and SSL certificates | 2 | Not Completed |
-| Configure automatic testing and image building | 2 | Not Completed |
-| Implement and test automatic deployment | 3 | Not Completed |
-| **Total** | **15** | **8 Points Completed** |
-
-## 1. Goals and Tasks for the Team
-
-### Story Points
+### Story Points for Sprint 5
 
 | User Story | Story Points | Status |
 | --- | ---: | --- |
@@ -35,6 +19,20 @@
 | Configure automatic testing and image building | 2 | Completed |
 | Implement and test automatic deployment | 3 | Completed |
 | **Total** | **15** | **15 Points Completed** |
+
+
+## Velocity Summary: Sprints 1–5
+
+| Sprint | Main Work Completed | Points |
+| --- | --- | ---: |
+| 1 | Backend code review | Not pointed |
+| 2 | Understood the backend, wrote up the review, drafted server requirements | 8 |
+| 3 | Reviewed configuration, built the Django image, ran the container locally | 8 |
+| 4 | Podman setup, container and image work, GitHub Actions configuration, overnight updates | 10 |
+| 5 | Server and SSH security, secrets and SSL, automated testing, image building and deployment | 15 |
+| **Total** | | **41** |
+
+**Average velocity:** about 10 points per pointed sprint 
 
 ### Assignments
 
@@ -76,7 +74,7 @@
 
 | Date | Hours | Description of Work |
 | --- | --- | --- |
-| Nov. 16 | 1 hr | Reviewed the remaining DevOps tasks from Sprint 4 and planned the automatic deployment process. |
+| Nov. 16 | 1 hr | Met with Rachel and reviewed the remaining DevOps tasks from Sprint 4 and planned the automatic deployment process. |
 | Nov. 17 | 1 hr 30 min | Configured the Ubuntu Linux server, deployment account, and necessary user permissions. |
 | Nov. 19 | 1 hr 30 min | Set up secure SSH access, configured GitHub Secrets, and successfully tested the connection between GitHub Actions and the Linux server. |
 | Nov. 23 | 1 hr 30 min | Verified Docker, Podman, and Podman Compose functionality by running test containers. |
@@ -84,7 +82,7 @@
 | Nov. 30 | 2 hrs | Configured server environment variables, required Secrets, and internal SSL certificates. |
 | Dec. 1 | 1 hr 30 min | Reviewed existing Docker and deployment configurations and identified improvements to the deployment process. |
 | Dec. 2 | 1 hr 30 min | Verified automated Ruff checks and Django tests and implemented automated Docker image building through GitHub Actions. |
-| Dec. 3 | 2 hrs | Automated image transfer to the Ubuntu server and implemented automated container deployment using Podman. |
+| Dec. 3 | 2 hrs | Met with Rachel - Automated image transfer to the Ubuntu server and implemented automated container deployment using Podman. |
 | Dec. 4 | 1 hr 30 min | Tested the CI/CD pipeline, successfully launched the Django web server, and verified server availability with an HTTP `200 OK` response. |
 | Dec. 5 | 1 hr | Planned: Complete the Sprint 5 report and document the final deployment process. |
 | **Total (Estimated)** | **16 hrs** | |
@@ -92,6 +90,27 @@
 Total hours of the entire project: 76 hours
 
 ### Rachel Eniola
+
+| Date | Hours | Description of Work |
+| --- | --- | --- |
+| Nov. 16 | 1 hr | Met with Ezra and Reviewed the remaining DevOps tasks from Sprint 4 and planned the automatic deployment process. |
+| Nov. 17 | 1 hr 15 min | Class Lecture |
+| Nov. 19 | 1 hr 15 min | Class Workday - Set up secure SSH access, configured GitHub Secrets, and successfully tested the connection between GitHub Actions and the Linux server. |
+| Nov. 21 | 1 hr | Completed Redemption and Computing Assignment along with Qui7 (read corresponding chapter) |
+| Nov. 21 | 35 min | Researched GitHub authentication using GitHub CLI and cloned the Python repository and Infrastructure submodule (shared with Ezra). |
+| Dec. 1 | 2 hrs | Class Lecture |
+| Dec. 1 | 1 hr 30 min | Reviewed existing Docker and deployment configurations and identified improvements to the deployment process. |
+| Dec. 3 | 1 hr 15 min | Class Workday - Met with Dr. Gothard discussed remaining tasks. |
+| Dec. 3 | 2 hrs | Met with Ezra - Automated image transfer to the Ubuntu server and implemented automated container deployment using Podman. |
+| Dec. 4 | 45min. | Tested the CI/CD pipeline, successfully launched the Django web server, and verified server availability with an HTTP `200 OK` response. |
+| Dec. 5 | 1 hr 30min | Summative Assessment - EXP. |
+| Dec. 5 | 1 hr | Sprint 5 report and document the final deployment process. |
+| Dec. 7 | 30 min | Sprint 5 report and document the final deployment process. |
+| Dec. 8 | 45 min | Sprint 5 report and document the final deployment process. |
+| **Total** | **16 hrs 20 min** | |
+
+
+
 
 
 
