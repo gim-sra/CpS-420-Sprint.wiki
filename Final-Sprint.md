@@ -144,7 +144,7 @@ We also verified that Docker, Podman, and Podman Compose were working properly. 
 
 One of the challenges we identified was that the existing deployment process builds container images directly on the Linux server. This means that the server is responsible for both building and running the application. Separating these responsibilities would allow us to test and build the application before deploying it.
 
-Although we completed many of the necessary setup tasks, the entire CI/CD pipeline is not fully functional yet. We still need to configure the server Secrets and SSL certificates, automate image building, and verify that the built images can be successfully deployed to the Linux server.
+Although we completed many of the necessary setup tasks, the entire CI/CD pipeline is not fully functional yet. 
 
 We can improve by documenting our configurations, testing each part of the deployment process individually, and making sure the application works correctly before automating the entire process.
 
