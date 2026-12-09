@@ -134,7 +134,7 @@ Overall, this sprint helped me understand how Linux, SSH, GitHub Actions, Docker
 
 ### Connect — Rachel Eniola
 
-This final sprint is where things finally started to click for me. Back in Sprint 2, I was mostly reading code and looking things up, and some days I felt like I was getting it and other days not as much. This time I could see how the pieces I had researched actually fit together, from SSH access and GitHub Secrets to building an image and deploying it with Podman. I connected this to what we learned in CpS 420 about DevOps, automation, testing, and working in small steps. I also leaned on my Linux, networking, and database classes. Seeing our web server answer with a `200 OK` was a rewarding moment, because it showed me that all the research and troubleshooting led to something I can look back on. Personally, I learned that I don't have to understand everything right away to contribute. Researching, asking questions, and talking things through with Ezra helped me grow more confident. I'm thankful for how we worked together, and I'll take that patience and teamwork with me into future IT work.
+This final sprint is where things finally started to click for me. Back in Sprint 2, I was mostly reading code and looking things up, and some days I felt like I was getting it and other days not as much. This time I could see how the pieces I had researched actually fit together, from SSH access and GitHub Secrets to building an image and deploying it with Podman. I connected this to what we learned in CpS 420 about DevOps, automation, testing, and working in small steps. I also leaned on my Linux, networking, and database classes. Seeing the work put into our server answer was very rewarding, because it showed me that all the research and troubleshooting led to something I can look back on. Personally, I learned that I don't have to understand everything right away to contribute. Researching, asking questions, and talking things through with Ezra helped me grow more confident. I'm thankful for how we worked together, and I'll take that patience and teamwork with me into future IT work.
 
 ### Inspect — Team
 
@@ -160,8 +160,21 @@ We will continue documenting our work and testing each configuration before movi
 
 ## 5. Team Analysis
 
+### Throughput:
+Our team completed 15 story points this sprint, covering all eight planned user stories. We secured the Linux server and SSH access (2 points), connected GitHub Actions to the server (2), verified the container environment (1), configured the repository and deployment environment (2), reviewed the existing deployment process (1), configured secrets and SSL certificates (2), set up automatic testing and image building (2), and implemented and tested automatic deployment (3).
 
+### Stability:
+We introduced 0 bugs after pushes this sprint, for a running total of 0. We received some pipeline (we are still working with pipeline) errors which we would just look up or research.
 
+### Velocity projection:
+This is our final sprint, so we have no next sprint to estimate. For a future team, we suggest starting deployment early even if with not much substantial research, downtime notifications, checking server security and automatic updates, and documenting the deployment process.
+
+### Corrections:
+Dr. Gothard gave us two recommendations on November 17:
+1. **Connect the Flutter app to the server:** Let the other teams know to connect the Flutter app to `artsandculture.bjucps.dev` for the rest of the semester, likely using an additional `.env` file.
+   - **Our action:** [talked with some teams not all]
+2. **Discuss hosting options:** Talk about other hosting options for future classes at our next meeting.
+   - **Our action:** [Discussed somewhat in latest class workday meeting]
 
 
 
