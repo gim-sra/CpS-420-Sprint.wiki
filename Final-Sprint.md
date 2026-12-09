@@ -109,9 +109,15 @@ Total hours of the entire project: 76 hours
 | Dec. 8 | 45 min | Sprint 5 report and document the final deployment process. |
 | **Total** | **16 hrs 20 min** | |
 
+## Combined Time Log: Rachel Eniola
 
-
-
+| Sprint | Total Time |
+| --- | ---: |
+| 2 | 16 hrs 34 min |
+| 3 | 17 hrs 37 min |
+| 4 | 19 hrs 35 min |
+| 5 | 16 hrs 20 min |
+| **Total (Sprints 2–5)** | **70 hrs 6 min** |
 
 
 ## 4. Reflections
@@ -128,7 +134,7 @@ Overall, this sprint helped me understand how Linux, SSH, GitHub Actions, Docker
 
 ### Connect — Rachel Eniola
 
-[Add Rachel's personal reflection on what she learned during this sprint.]
+This final sprint is where things finally started to click for me. Back in Sprint 2, I was mostly reading code and looking things up, and some days I felt like I was getting it and other days not as much. This time I could see how the pieces I had researched actually fit together, from SSH access and GitHub Secrets to building an image and deploying it with Podman. I connected this to what we learned in CpS 420 about DevOps, automation, testing, and working in small steps. I also leaned on my Linux, networking, and database classes. Seeing our web server answer with a `200 OK` was a rewarding moment, because it showed me that all the research and troubleshooting led to something I can look back on. Personally, I learned that I don't have to understand everything right away to contribute. Researching, asking questions, and talking things through with Ezra helped me grow more confident. I'm thankful for how we worked together, and I'll take that patience and teamwork with me into future IT work.
 
 ### Inspect — Team
 
